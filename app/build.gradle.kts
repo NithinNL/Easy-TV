@@ -54,5 +54,6 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.tooling)
     implementation("androidx.media3:media3-exoplayer:1.5.1") //videospeler
     implementation("androidx.media3:media3-exoplayer-hls:1.5.1") //videospeler
+    implementation("androidx.media3:media3-exoplayer-dash:1.5.0")
     implementation("androidx.media3:media3-ui:1.5.1") //videospeler
 }
